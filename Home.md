@@ -1,4 +1,6 @@
-Welcome to the yii2-chartjs wiki!
+# yii2-chartjs
+
+A simple Yii extension for Chart.js
 
 ## Versioning
 
